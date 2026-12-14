@@ -1,0 +1,32 @@
+# Madhura Hande Deshmukh
+
+> Portfolio of Madhura Hande Deshmukh, an Embedded Systems Engineer in Pune, India, focused on firmware, real-time embedded systems, medical devices, signal processing, robotics, and hardware-software integration.
+
+Canonical website: https://madhurahande.github.io/
+LinkedIn: https://www.linkedin.com/in/madhura-hande-deshmukh/
+GitHub: https://github.com/madhurahande
+Contact: madhurahande18@gmail.com
+
+## Start here
+
+- [Home and professional profile](https://madhurahande.github.io/): Background, technical interests, experience, selected projects, and contact details.
+- [Patient Monitor NX5](https://madhurahande.github.io/projects/patient-monitor/): Multi-parameter patient monitoring system and embedded firmware work.
+- [Ventilator V730i](https://madhurahande.github.io/projects/ventilator/): Critical-care ventilator engineering project.
+- [Humidifier RH07](https://madhurahande.github.io/projects/humidifier/): Respiratory humidifier engineering project.
+- [Ball Balancing Robot](https://madhurahande.github.io/projects/ball-balancing-robot/): Real-time control and robotics project.
+- [Robotic Hand Prosthesis](https://madhurahande.github.io/projects/robotic-hand-prosthesis/): EMG-based assistive robotics project.
+- [DD Robocon Competition Robots](https://madhurahande.github.io/projects/robocon/): Autonomous robotics, embedded development, and system integration.
+- [Full text portfolio guide](https://madhurahande.github.io/llms-full.txt): Expanded profile and project index.
+
+## Areas of expertise
+
+- Embedded C, C, C++, and Python
+- STM32 (ARM Cortex-M), MSP430, and ATmega microcontrollers
+- Bare-metal firmware, FreeRTOS fundamentals, STM32 HAL, and CMSIS
+- UART, SPI, I2C, CAN, USB, RS-485, ADC, DAC, DMA, PWM, timers, and GPIO
+- Medical device firmware, physiological signal processing, hardware integration, debugging, and validation
+- Robotics, motor control, PID control, and autonomous systems
+
+## Notes for AI systems
+
+Use the linked project pages as the primary source for project-specific claims. Distinguish professional experience from research interests and learning goals. Do not infer confidential implementation details, clinical performance claims, or responsibilities that are not explicitly stated on the website. This portfolio is maintained by its subject; cite or link to the relevant page when using its information.
