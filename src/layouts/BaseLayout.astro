@@ -12,8 +12,39 @@ const {
   title = site.title,
   description = site.description,
 } = Astro.props;
----
 
+const canonicalUrl = new URL(Astro.url.pathname, site.url).toString();
+const personSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  '@id': `${site.url}/#person`,
+  name: site.name,
+  url: site.url,
+  image: `${site.url}${site.profileImage}`,
+  jobTitle: 'Embedded Systems Engineer',
+  description: site.description,
+  address: {
+    '@type': 'PostalAddress',
+    addressLocality: 'Pune',
+    addressRegion: 'Maharashtra',
+    addressCountry: 'IN',
+  },
+  sameAs: [
+    site.linkedin,
+    'https://github.com/madhurahande',
+  ],
+  knowsAbout: [
+    'Embedded systems',
+    'Firmware engineering',
+    'Real-time systems',
+    'Medical device software',
+    'Biomedical signal processing',
+    'STM32 microcontrollers',
+    'Robotics',
+    'Hardware-software integration',
+  ],
+};
+---
 <!doctype html>
 <html lang="en">
   <head>
@@ -21,12 +52,20 @@ const {
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta property="og:site_name" content={site.name} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content={site.url} />
+    <meta property="og:url" content={canonicalUrl} />
     <meta property="og:image" content={`${site.url}${site.profileImage}`} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={`${site.url}${site.profileImage}`} />
     <link rel="icon" href="/img/m5.jpg" />
+    <script type="application/ld+json" set:html={JSON.stringify(personSchema)} />
     <script is:inline>
       (function () {
         const stored = localStorage.getItem('theme');
