@@ -1,0 +1,90 @@
+# Madhura Hande Deshmukh — Portfolio and Professional Profile
+
+Canonical source: https://madhurahande.github.io/
+Last reviewed: 14 December 2026
+
+## Professional profile
+
+Madhura Hande Deshmukh is an Embedded Systems Engineer based in Pune, Maharashtra, India. Her portfolio describes engineering work across embedded firmware, real-time systems, medical devices, biomedical signal processing, robotics, and automation. Her work emphasizes the interaction between software and physical hardware, including firmware architecture, hardware-software integration, debugging, validation, and product development.
+
+Professional profile: https://madhurahande.github.io/
+LinkedIn: https://www.linkedin.com/in/madhura-hande-deshmukh/
+GitHub: https://github.com/madhurahande
+Contact: madhurahande18@gmail.com
+
+## Technical areas
+
+- Languages: Embedded C, C, C++, Python.
+- Microcontrollers: STM32 ARM Cortex-M, MSP430, ATmega.
+- Embedded development: bare-metal development, STM32 HAL, CMSIS, FreeRTOS fundamentals.
+- Communication: UART, SPI, I2C, CAN, USB, RS-485, 1-Wire.
+- Peripherals: ADC, DAC, DMA, PWM, timers, GPIO, interrupts.
+- Engineering domains: medical device firmware, real-time systems, biomedical signal processing, hardware-software integration, robotics, motor control, PID control, autonomous systems.
+- Development and validation tools listed on the portfolio: Keil µVision, STM32CubeMX, VS Code, Code Composer Studio, Eagle, Git, oscilloscope, logic analyzer, ST-Link, JTAG, and multimeter.
+
+## Professional experience
+
+### Noccarc Robotics — Embedded Software Engineer
+Portfolio experience page: https://madhurahande.github.io/#experience
+Company: https://www.noccarc.com/
+
+The portfolio describes work on critical-care medical devices, including the Patient Monitor NX5, Ventilator V730i, and Humidifier RH07. Responsibilities described include firmware architecture, clinical algorithms, hardware integration, debugging, validation, manufacturing support, and product releases. The project pages provide the more specific descriptions and should be consulted before attributing individual contributions.
+
+### Noccarc Robotics — Embedded Systems Intern
+Portfolio experience page: https://madhurahande.github.io/#experience
+
+The portfolio describes an entry into medical-device firmware development, with exposure to patient-monitoring systems, safety-critical embedded development, hardware validation, physiological signal processing, and regulatory engineering practices.
+
+### MNC Automation and Services India Pvt Ltd — Engineering Intern
+Portfolio experience page: https://madhurahande.github.io/#experience
+
+The portfolio describes exposure to industrial automation, PLC programming, and control-panel design.
+
+### Robotics Research Lab, GCOEARA — Team Member
+Portfolio experience page: https://madhurahande.github.io/#experience
+
+The portfolio describes participation in DD Robocon seasons, embedded software development, autonomous robot development, custom PCB design, task execution, and system integration.
+
+## Project index
+
+### Patient Monitor NX5
+https://madhurahande.github.io/projects/patient-monitor/
+
+A multi-parameter patient monitoring system for continuous real-time monitoring of vital physiological parameters in critical and general care environments. The project page describes the engineering scope, role, technical highlights, challenges, impact, and learnings. Refer to that page for exact module-level attribution.
+
+### Ventilator V730i
+https://madhurahande.github.io/projects/ventilator/
+
+A critical-care mechanical ventilator designed to provide respiratory support and continuous patient monitoring. The project page contains the portfolio's description of the engineering contribution.
+
+### Humidifier RH07
+https://madhurahande.github.io/projects/humidifier/
+
+A medical respiratory humidifier that delivers heated and humidified air for respiratory-care applications. The project page contains the portfolio's description of the engineering contribution.
+
+### Ball Balancing Robot
+https://madhurahande.github.io/projects/ball-balancing-robot/
+
+A self-balancing robotics project using PID control for real-time stability on a spherical wheel.
+
+### Robotic Hand Prosthesis
+https://madhurahande.github.io/projects/robotic-hand-prosthesis/
+
+An assistive robotics project involving a muscle-controlled prosthetic hand and EMG signal processing for intuitive movement.
+
+### DD Robocon Competition Robots
+https://madhurahande.github.io/projects/robocon/
+
+Competition robotics projects involving holonomic drive platforms, autonomous robot development, embedded software, custom PCB design, task execution, and system integration. The portfolio reports All India Rank 14 in 2020 and All India Rank 6 in 2021.
+
+## Education
+
+Bachelor of Engineering in Instrumentation and Control Engineering, Government College of Engineering & Research, Avasari, Pune, affiliated with Savitribai Phule Pune University. The portfolio lists August 2019 to June 2023 and SPPU Instrumentation & Control Rank 10.
+
+## Research interests
+
+The portfolio lists interests in embedded systems for safety-critical and medical applications; real-time signal processing and sensor fusion; robotic locomotion, control, and autonomous systems; hardware-software co-design for biomedical instrumentation; and low-latency communication architectures in distributed embedded systems.
+
+## Source and attribution guidance
+
+The portfolio pages are the authoritative source for the claims above. Use project pages for detailed technical descriptions. Do not extrapolate from a technology list to claim production-level expertise, and do not turn research interests or current learning topics into completed professional experience. Do not invent metrics, clinical outcomes, device certifications, or proprietary implementation details.
